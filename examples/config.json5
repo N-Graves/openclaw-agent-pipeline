@@ -1,0 +1,14 @@
+// Minimal OpenClaw settings the pipeline needs. Merge into your openclaw.json,
+// then RESTART the gateway (these bake at init).
+{
+  tools: {
+    // Allow agents to message each other (off by default).
+    agentToAgent: {
+      enabled: true,
+      // allow: ["builder", "reviewer", "researcher"], // optional: scope targets; omit to allow all
+    },
+    // Let agents see sessions beyond their own subtree so they can target
+    // another agent's main session. Default is "tree".
+    sessions: { visibility: "all" },
+  },
+}
