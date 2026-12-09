@@ -73,6 +73,10 @@ outcomes, the messaging settings, and two honest caveats worth knowing up front:
 OpenClaw with the gateway running (developed against `2026.6.6`), `gh` for the PR
 step, and a git remote for the builder to push to.
 
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem or send a change, and [SECURITY.md](SECURITY.md) for reporting a vulnerability privately. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
 ## License
 
 MIT — see [LICENSE](LICENSE). PRs and ideas welcome.
